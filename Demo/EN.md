@@ -34,7 +34,7 @@ Before joining the network, the user sees and confirms the network policy: respe
 ![Area list: System/News, Personal mail, Local folders, RU/EN/ZH echo conferences](Sccreenshots/s4.1.EN.png)
 ![The same screen after switching to dark theme (F8)](Sccreenshots/s4.2.EN.png)
 
-The application's main screen, GoldED-style: the system area `SYS.ANNOUNCE`, personal mail (`NETMAIL`), local folders (`ARCHIVE`/`IN`/`OUT`), and the starter set of echo conferences (`EN.TALK`, `RU.TALK`, `ZH.TALK`). Under the header is a network summary ("FIDO network: 2 · RU 2 · Meshtastic 2 / MeshCore 0 · updated 7 min ago"); the bottom line shows live status: `C:1 H:1` (nearby clients/hubs), `RADIO`, `Internet: ✓`, `HUB: ✓`, `Channel: fast`, with key hints below. The second screenshot is the same screen after toggling the light theme to dark (the `F8` key).
+The application's main screen, GoldED-style: the system area `SYS.ANNOUNCE`, personal mail (`NETMAIL`), local folders (`ARCHIVE`/`IN`/`OUT`), and the starter set of echo conferences (`EN.TALK`, `RU.TALK`, `ZH.TALK`). Under the header is a network summary ("FIDO network: 1 · RU 1 · Meshtastic 1 / MeshCore 0 · updated just now"); the bottom line shows live status: `C:1 H:1` (nearby clients/hubs), `RADIO`, `Internet: ✓`, `HUB: ✓`, `Channel: fast`, with key hints below. The second screenshot is the same screen after toggling the light theme to dark (the `F8` key).
 
 ### 6. Quick echo search (A)
 
@@ -58,13 +58,13 @@ The `S` key — subscribe to an echo conference from the shared catalog by count
 
 ![Table of nearby nodes: roles, path, internet indicator, battery](Sccreenshots/s5.EN.png)
 
-The "Nearby Nodes" screen (`F6` key): the `available / known` counter in the header, the own node, and the "FIDO Hubs/Clients" and "Participants" groups (`CLIENT`/`CLIENT_MUTE`/`CLIENT_BASE`). The "Path" column merges hop count with the connection method ("1 hop away, via MQTT", "Relay, confirmed by protocol at 13:22", "Unknown"); then an internet-access indicator and battery level.
+The "Nearby Nodes" screen (`F6` key): the `available / known` counter in the header, the own node, and the "FIDO Hubs/Clients" and "Participants" groups (`CLIENT`/`CLIENT_MUTE`/`CLIENT_BASE`). The "Path" column shows the connection method ("MQTT", "Relay, protocol confirmed at 16:23", "Unknown"); then an internet-access indicator and battery level.
 
 ### 10. Connection log (F9)
 
 ![Log: MQTT bridge, frame send/receive, area sync](Sccreenshots/s6.EN.png)
 
-The diagnostic log (`F9` key): MQTT bridge activity (receiving from the broker, forwarding to the board, `PUBACK`), sending and assembling protocol frame fragments (`SYNC_REQ`, `SYNC_OFFER`), delivery confirmed over MQTT without a LoRa ACK, and per-echo exchange totals — all localized in the interface language.
+The diagnostic log (`F9` key): MQTT bridge activity (frames received from the broker and forwarded to the board, `PUBACK` confirmations), sending and acknowledging radio fragments (`3/6`, `4/6`), and an event-loop pulse line — all localized in the interface language.
 
 ### 11. Message thread tree
 
